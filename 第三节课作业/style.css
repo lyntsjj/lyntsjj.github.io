@@ -1,0 +1,27 @@
+body {
+    text-align: center;
+    color: rgb(0, 128, 122);
+    background-color: #3da6da;
+    font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+h1 {
+    font-family: Helvetica, Geneva, Arial, SunSans-Regular, sans-serif;
+    color: rgb(181, 99, 220);
+}
+
+h2 {
+    font-size: 30px;
+    color: rgb(243, 235, 94);
+}
+
+p {
+    font-size: 18px;
+    color: rgb(243, 181, 94);
+}
+
+
+#result {
+    font-size: 20px;
+    color: rgb(243, 181, 94);
+}
